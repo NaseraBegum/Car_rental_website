@@ -123,20 +123,6 @@ Provides administrative control over vehicles, bookings, and users.
 * AI-Based Vehicle Recommendations
 * Cloud Deployment
 
----
 
-## Screenshots
 
-* Home Page
-* Car Listing Page
-* Booking Page
-* Customer Dashboard
-* Admin Dashboard
 
----
-
-## Author
-
-Nasera Begum
-
-Bachelor of Technology (Information Technology)
